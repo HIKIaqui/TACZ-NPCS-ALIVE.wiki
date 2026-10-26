@@ -1,0 +1,30 @@
+## Start here
+
+- [TACZ NPCs Alive — configuration wiki](Home)
+- [Getting started](Getting-Started)
+- [Configuration map and inheritance](Configuration-Map)
+- [Configuration recipes](Configuration-Recipes)
+
+## Reference
+
+- [Behavior and perception](Behavior-and-Perception)
+- [Offline loot by biome](Biome-Loot)
+- [Resting, campfires and social space](Campfires-and-Resting)
+- [Combat: reaction, accuracy and firing patterns](Combat)
+- [Administrator commands](Commands)
+- [Recruitment and companion orders](Companions)
+- [Dialogue profiles and selection rules](Dialogues)
+- [Factions, relations and player reputation](Factions-and-Reputation)
+- [Friendly-fire prevention and damage protection](Friendly-Fire)
+- [Greetings and contextual replies](Greetings-and-Replies)
+- [Inventory, interests and item replacement](Inventory-and-Interests)
+- [Levels, health and accuracy progression](Levels-and-Progression)
+- [Loadouts and equipment](Loadouts-and-Equipment)
+- [Offline activity and the time wallet](Offline-Actions)
+- [Autonomous NPC quests](Quests)
+- [Player supply requests](Requests)
+- [Spawning and structure replacement](Spawning-and-Structures)
+- [Trading, prices and currency denominations](Trading-and-Currencies)
+- [Experimental offline travel](Travel)
+- [Troubleshooting and migration](Troubleshooting-and-Migration)
+- [Weapon-specific percentage modifiers](Weapon-Modifiers)
