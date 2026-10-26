@@ -2,7 +2,7 @@
 
 Build NPC groups that have their own equipment, relationships, supplies and goals. This wiki explains the configuration used by the customized TACZ NPCs Alive build.
 
-**Documentation baseline:** `2.1.0-hiki.friendlyfire.1` (Minecraft 1.21.1). Older upstream releases may not support these settings. The latest cumulative patch includes all the systems described here; a historical release name does not identify a separate required mod.
+**Documentation baseline:** `2.2.1-hiki.c2me.1` (Minecraft 1.21.1). Older upstream releases may not support these settings. The latest cumulative patch includes all the systems described here; a historical release name does not identify a separate required mod.
 
 ## Start here
 
