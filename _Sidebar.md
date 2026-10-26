@@ -1,6 +1,6 @@
 ## Start here
 
-- [TACZ NPCs Alive — configuration wiki](Home)
+- [TACZ NPCs Alive : Configuration Wiki](Home)
 - [Getting started](Getting-Started)
 - [Configuration map and inheritance](Configuration-Map)
 - [Configuration recipes](Configuration-Recipes)
