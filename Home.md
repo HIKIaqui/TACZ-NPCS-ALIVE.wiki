@@ -1,4 +1,4 @@
-# TACZ NPCs Alive — configuration wiki
+# TACZ NPCs Alive : Configuration Wiki
 
 Build NPC groups that have their own equipment, relationships, supplies and goals. This wiki explains the configuration used by the customized TACZ NPCs Alive build.
 
