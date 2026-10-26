@@ -34,7 +34,19 @@ Health bonus = min(max(0, maxHealth − baseHealth), level × healthPerLevel). T
 ## Minimum starting level
 
 ```json
-{"loadouts":{"military":{"minSpawnLevel":2},"guard":{"minSpawnLevel":2},"survivor":{"minSpawnLevel":0}}}
+{
+    "loadouts": {
+        "military": {
+            "minSpawnLevel":2
+        },
+        "guard": {
+            "minSpawnLevel":2
+        },
+        "survivor": {
+            "minSpawnLevel":0
+        }
+    }
+}
 ```
 
 This is a partial master quest file. The literal loadout ID `military` has a built-in minimum of 2 even in old configs; other IDs default to 0. Set military explicitly to 0 to disable that special default.

@@ -12,7 +12,10 @@ Merge this entry into `config/tacznpc_loadouts.json`:
 {
   "guard": {
     "faction": "settlers",
-    "relations": {"settlers": 50, "monster": -100},
+    "relations": {
+      "settlers": 50,
+      "monster": -100
+      },
     "names": ["Morgan", "Robin"],
     "primary": "%tacz:ak47",
     "helmet": "minecraft:iron_helmet"

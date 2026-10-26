@@ -5,7 +5,11 @@
 ```json
 {
   "minecraft:village_plains": [
-    {"entities":["minecraft:villager"],"loadout":"guard","chance":0.25}
+    {
+      "entities":["minecraft:villager"],
+      "loadout":"guard",
+      "chance":0.25
+    }
   ]
 }
 ```

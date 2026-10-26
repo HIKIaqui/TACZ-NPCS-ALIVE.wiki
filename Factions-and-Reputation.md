@@ -5,7 +5,15 @@
 Loadout `faction` defines identity. `relations` is a numeric object, replacing the removed `aligned` and `opposed` arrays:
 
 ```json
-{"faction":"settlers","relations":{"settlers":50,"trader":100,"raiders":-100,"monster":-100}}
+{
+    "faction":"settlers",
+    "relations": {
+        "settlers":50,
+        "trader":100,
+        "raiders":-100,
+        "monster":-100
+    }
+}
 ```
 
 This is a loadout object, not a complete root file. Relations are directional: A liking B does not mean B likes A. Social actions that require mutual alliance check both directions. Sharing a faction or entity type does not automatically create an alliance; explicitly configure it.
@@ -15,7 +23,10 @@ For another TACZ NPC, an exact target loadout ID wins over its faction ID. Expli
 `tacznpc_factions.json` groups non-NPC entity types:
 
 ```json
-{"settlers":["minecraft:villager","minecraft:wandering_trader"],"raiders":["minecraft:pillager","minecraft:vindicator"]}
+{
+    "settlers": ["minecraft:villager","minecraft:wandering_trader"],
+    "raiders":["minecraft:pillager","minecraft:vindicator"]
+}
 ```
 
 Configured entity groups take precedence over vanilla mob categories such as `monster`. If several configured groups match, the lowest configured relation wins. Player relationships do not use `relations.players`; that field is rejected.
@@ -25,7 +36,15 @@ Configured entity groups take precedence over vanilla mob categories such as `mo
 **File:** `tacznpc_reputation.json`.
 
 ```json
-{"hostileAt":-50,"alliedAt":50,"tradeMinimum":-49,"defaultFactionReputation":0,"factionDefaults":{"settlers":10}}
+{
+    "hostileAt":-50,
+    "alliedAt":50,
+    "tradeMinimum":-49,
+    "defaultFactionReputation":0,
+    "factionDefaults": {
+        "settlers":10
+    }
+}
 ```
 
 **Effective reputation = player–faction reputation + player–individual-NPC reputation.** It is used for reputation checks. Personal reputation is keyed by the NPC's UUID, so friendship with one NPC need not make its faction friendly.

@@ -12,7 +12,16 @@
 | currencyRewardMultiplier | 1.5 | Base item value multiplier; 0–10000, up to four decimal places |
 
 ```json
-{"defaults":{"currencyRewardMultiplier":1.5},"loadouts":{"guard":{"cooldownTicks":12000}}}
+{
+    "defaults": {
+        "currencyRewardMultiplier":1.5
+    },
+    "loadouts": {
+        "guard": {
+            "cooldownTicks":12000
+        }
+    }
+}
 ```
 
 ## How the NPC chooses an item

@@ -4,15 +4,31 @@
 
 ```json
 {
-  "combat":{"friendlyFire":{
-    "shotCheck":{"enabled":true,"corridorRadius":0.35,"retryTicks":4},
-    "damageReduction":{
-      "enabled":true,
-      "allies":{"enabled":true,"damagePercent":50},
-      "nearbyAllies":{"enabled":true,"withinBlocks":6,"damagePercent":25},
-      "companionGroup":{"enabled":true,"damagePercent":10}
+  "combat":{
+    "friendlyFire":{
+      "shotCheck": {
+        "enabled":true,
+        "corridorRadius":0.35,
+        "retryTicks":4
+      },
+      "damageReduction": {
+        "enabled":true,
+        "allies": {
+          "enabled":true,
+          "damagePercent":50
+        },
+        "nearbyAllies": {
+          "enabled":true,
+          "withinBlocks":6,
+          "damagePercent":25
+        },
+        "companionGroup": {
+          "enabled":true,
+          "damagePercent":10
+        }
+      }
     }
-  }}
+  }
 }
 ```
 

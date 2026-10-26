@@ -18,11 +18,25 @@ If the definition directory does not exist, example quests are installed. An exi
 
 ```json
 {
-  "enabled":true,"weight":1,"xp":25,
-  "loadouts":["guard"],"dimensions":["minecraft:overworld"],
-  "acceptance":{"requireOutsideObjective":true},
-  "objective":{"type":"biome","targets":["minecraft:plains"],"minTravelDistance":32},
-  "dialogues":{"default":{"activity":["Looking for open country."],"news":["The plains might be safer."]}}
+  "enabled":true,
+  "weight":1,
+  "xp":25,
+  "loadouts":["guard"],
+  "dimensions":["minecraft:overworld"],
+  "acceptance": {
+    "requireOutsideObjective":true
+  },
+  "objective": {
+    "type":"biome",
+    "targets":["minecraft:plains"],
+    "minTravelDistance":32
+  },
+  "dialogues": {
+    "default": {
+      "activity":["Looking for open country."],
+      "news":["The plains might be safer."]
+    }
+  }
 }
 ```
 

@@ -27,7 +27,25 @@ Global settings live under `offlineActions`, with `enabled=true`. Overrides live
 Every action has `enabled`, `cost` (integer 1–1000000) and `weight` (integer 1–1000). Weight is a relative choice probability among eligible affordable actions, not a percent. Use enabled=false instead of weight=0.
 
 ```json
-{"offlineActions":{"meetAllies":{"enabled":false}},"loadouts":{"guard":{"offlineActions":{"loot":{"weight":3},"rest":{"cost":2}}}}}
+{
+    "offlineActions": {
+        "meetAllies": {
+            "enabled":false
+        }
+    },
+    "loadouts": {
+        "guard": {
+            "offlineActions": {
+                "loot": {
+                    "weight":3
+                },
+                "rest": {
+                    "cost":2
+                }
+            }
+        }
+    }
+}
 ```
 
 Cost normally means cost × ticksPerPoint wallet ticks. Travel pays its distance-based cost at arrival instead. Processing permits one eligible attempt per NPC per second under the shared per-tick budget; failed mutations have bounded retries. A valid loot roll can still cost credit when nothing useful was retained.

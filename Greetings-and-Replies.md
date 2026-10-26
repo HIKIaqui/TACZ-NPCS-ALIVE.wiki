@@ -7,9 +7,21 @@
 ```json
 {
   "enabled":true,
-  "defaults":{"neutral":[],"friendly":["Good to see you."],"allied":["What do you need, friend?"]},
-  "factions":{"settlers":{"friendly":["Welcome back to the outpost."]}},
-  "loadouts":{"guard":{"allied":["I've got your back."]}}
+  "defaults": {
+    "neutral":[],
+    "friendly":["Good to see you."],
+    "allied":["What do you need, friend?"]
+  },
+  "factions": {
+    "settlers": {
+      "friendly":["Welcome back to the outpost."]
+    }
+  },
+  "loadouts": {
+    "guard": {
+      "allied":["I've got your back."]
+    }
+  }
 }
 ```
 
@@ -25,8 +37,17 @@ For the current tier, priority is loadout → faction → defaults → authored 
 
 ```json
 {
-  "defaults":{"activity":[],"news":["Nothing new today."],"help":[],"follow":[]},
-  "loadouts":{"guard":{"activity":["Watching the road."]}}
+  "defaults": {
+    "activity":[],
+    "news":["Nothing new today."],
+    "help":[],
+    "follow":[]
+  },
+  "loadouts": {
+    "guard": {
+      "activity":["Watching the road."]
+    }
+  }
 }
 ```
 

@@ -50,7 +50,30 @@ Final NPC aim error combines the base value, interpolated curve, level aim multi
 Example partial loadout override:
 
 ```json
-{"loadouts":{"guard":{"combat":{"reactionTimeTicks":{"min":16,"max":28},"burstShots":{"min":2,"max":3},"weapons":{"mg":{"burstShots":{"min":4,"max":6}}}}}}}
+{"loadouts":
+  {
+    "guard": {
+      "combat": {
+        "reactionTimeTicks": {
+          "min":16,
+          "max":28
+        },
+        "burstShots": {
+          "min":2,
+          "max":3
+        },
+        "weapons": {
+          "mg": {
+              "burstShots": {
+                "min":4,
+                "max":6
+              }
+            }
+        }
+      }
+    }
+  }
+}
 ```
 
 A common firing field supplied at the loadout level replaces the inherited value for every category. Then a category entry in that same loadout overrides it. Thus this guard uses 2–3 shots generally and 4–6 for mg, before GunId percentages.

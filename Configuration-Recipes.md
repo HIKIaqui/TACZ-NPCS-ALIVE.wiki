@@ -7,7 +7,17 @@ Each JSON block below is a valid **partial file**. Merge its fields into the nam
 File: tacznpc_behavior.json.
 
 ```json
-{"combat":{"friendlyFire":{"damageReduction":{"companionGroup":{"damagePercent":0}}}}}
+{
+    "combat": { 
+        "friendlyFire": {
+            "damageReduction": {
+                "companionGroup": {
+                    "damagePercent": 0
+                }
+            }
+        }
+    }
+}
 ```
 
 This is not player immunity: hostile and player-origin damage are unchanged.
@@ -15,7 +25,15 @@ This is not player immunity: hostile and player-origin damage are unchanged.
 ## Disable only the pre-shot ally check
 
 ```json
-{"combat":{"friendlyFire":{"shotCheck":{"enabled":false}}}}
+{
+    "combat": {
+        "friendlyFire": { 
+            "shotCheck": {
+                "enabled":false
+            }
+        }
+    }
+}
 ```
 
 Damage reduction remains enabled. To disable only mitigation, set damageReduction.enabled=false instead.
@@ -23,13 +41,33 @@ Damage reduction remains enabled. To disable only mitigation, set damageReductio
 ## Undo the built-in minigun modifiers
 
 ```json
-{"combat":{"weaponModifiers":{"tacz:minigun":{"burstShotsPercent":100,"shotIntervalTicksPercent":100}}}}
+{
+    "combat": {
+        "weaponModifiers": {
+            "tacz:minigun": {
+                "burstShotsPercent":100,
+                "shotIntervalTicksPercent":100 
+            }
+        }
+    }
+}
 ```
 
 ## Make a guard slower to react without changing other loadouts
 
 ```json
-{"loadouts":{"guard":{"combat":{"reactionTimeTicks":{"min":20,"max":35}}}}}
+{
+    "loadouts": {
+        "guard": {
+            "combat": {
+                "reactionTimeTicks": {
+                    "min":20,
+                    "max":35
+                }
+            }
+        }
+    }
+}
 ```
 
 Do not use aimDistance as a maximum attack range; it is the ADS threshold.
@@ -39,13 +77,27 @@ Do not use aimDistance as a maximum attack range; it is the ADS threshold.
 File: tacznpc_inventory.json.
 
 ```json
-{"loadouts":{"guard":{"maxCargoSlots":18}}}
+{
+    "loadouts": {
+        "guard": {
+            "maxCargoSlots":18
+        }
+    }
+}
 ```
 
 ## Make one item valuable to collect but inexpensive to buy
 
 ```json
-{"loadouts":{"guard":{"interests":[{"item":"minecraft:bread","weight":20,"basePrice":2}]}}}
+{
+    "loadouts": {
+        "guard": {
+            "interests": [
+                {"item":"minecraft:bread","weight":20,"basePrice":2}
+            ]
+        }
+    }
+}
 ```
 
 This array replaces that loadout's entire inherited interest list. Include its other interests when merging.
@@ -55,7 +107,13 @@ This array replaces that loadout's entire inherited interest list. Include its o
 File: tacznpc_quests.json.
 
 ```json
-{"loadouts":{"guard":{"minSpawnLevel":2}}}
+{
+    "loadouts": {
+        "guard": {
+            "minSpawnLevel":2
+        }
+    }
+}
 ```
 
 Only fresh template initialization receives the floor. Use XP commands for existing NPCs.
@@ -65,7 +123,13 @@ Only fresh template initialization receives the floor. Use XP commands for exist
 File: tacznpc_offline_actions.json.
 
 ```json
-{"offlineActions":{"meetAllies":{"enabled":false}}}
+{
+    "offlineActions": {
+        "meetAllies": {
+            "enabled":false
+        }
+    }
+}
 ```
 
 ## Disable requests for guards
@@ -73,7 +137,13 @@ File: tacznpc_offline_actions.json.
 File: tacznpc_requests.json.
 
 ```json
-{"loadouts":{"guard":{"enabled":false}}}
+{
+    "loadouts": {
+        "guard": {
+            "enabled":false
+        }
+    }
+}
 ```
 
 ## Offer no offline loot in deserts
@@ -81,7 +151,10 @@ File: tacznpc_requests.json.
 File: tacznpc_loot/desert.json.
 
 ```json
-{"biomes":["minecraft:desert"],"pools":[]}
+{
+    "biomes":["minecraft:desert"],
+    "pools":[]
+}
 ```
 
 Do not assign minecraft:desert in another active loot file.
@@ -91,7 +164,9 @@ Do not assign minecraft:desert in another active loot file.
 File: tacznpc_greetings.json.
 
 ```json
-{"enabled":false}
+{
+    "enabled":false
+}
 ```
 
 After any recipe, run /tacznpcs_reload, inspect the log and test the intended loadout. [Commands](Commands) are more reliable than guessing which configuration the NPC is using.

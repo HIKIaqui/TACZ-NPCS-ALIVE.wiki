@@ -28,7 +28,11 @@ Equipment loot tables and `tacznpc_loot/` are different: the latter generates of
 {
   "guard": {
     "faction": "settlers",
-    "relations": {"settlers": 50, "raiders": -100, "monster": -100},
+    "relations": {
+      "settlers": 50,
+      "raiders": -100,
+      "monster": -100
+    },
     "names": ["Morgan", "Robin"],
     "primary": "%tacz:ak47",
     "helmet": "minecraft:iron_helmet",

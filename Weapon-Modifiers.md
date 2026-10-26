@@ -3,7 +3,16 @@
 **File:** `tacznpc_behavior.json` → `combat.weaponModifiers`. The same map is allowed inside a loadout's combat section.
 
 ```json
-{"combat":{"weaponModifiers":{"tacz:minigun":{"burstShotsPercent":500,"shotIntervalTicksPercent":25}}}}
+{
+    "combat": {
+        "weaponModifiers": {
+            "tacz:minigun": {
+                "burstShotsPercent":500,
+                "shotIntervalTicksPercent":25
+            }
+        }
+    }
+}
 ```
 
 These two minigun modifiers are already built in, including for older files without this map. Unspecified other guns use 100% in every field.
@@ -28,7 +37,19 @@ Counts/times round to the nearest integer, halves upward. Bursts keep at least o
 A loadout replaces only the percentages it supplies; it does not multiply the global percentage a second time:
 
 ```json
-{"loadouts":{"guard":{"combat":{"weaponModifiers":{"tacz:minigun":{"burstShotsPercent":700}}}}}}
+{
+    "loadouts": {
+        "guard": {
+            "combat": {
+                "weaponModifiers": {
+                    "tacz:minigun": {
+                        "burstShotsPercent":700
+                    }
+                }
+            }
+        }
+    }
+}
 ```
 
 The guard gets x7 burst count and inherits the minigun's 25% extra interval. Set those two fields explicitly to 100 to neutralize the built-in minigun behavior. An empty map/object inherits; it does not remove built-ins.

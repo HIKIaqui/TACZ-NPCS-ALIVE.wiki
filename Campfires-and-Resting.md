@@ -44,8 +44,17 @@ Rest is subordinate to urgent behavior. It does not make an NPC ignore combat. T
 
 ```json
 {
-  "campfires":{"CampfiresExtinguishAfterTime":false},
-  "loadouts":{"guard":{"campfire":{"canCreate":false,"canLight":true}}}
+  "campfires": {
+    "CampfiresExtinguishAfterTime":false
+  },
+  "loadouts": {
+    "guard": {
+      "campfire": {
+        "canCreate":false,
+        "canLight":true
+      }
+    }
+  }
 }
 ```
 

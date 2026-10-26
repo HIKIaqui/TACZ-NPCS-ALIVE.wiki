@@ -4,8 +4,18 @@
 
 ```json
 {
-  "perception":{"calmRange":16,"restingRange":6,"alertRange":48},
-  "loadouts":{"guard":{"perception":{"calmRange":24}}}
+  "perception": {
+    "calmRange":16,
+    "restingRange":6,
+    "alertRange":48
+  },
+  "loadouts": {
+    "guard": {
+      "perception": {
+        "calmRange":24
+      }
+    }
+  }
 }
 ```
 
