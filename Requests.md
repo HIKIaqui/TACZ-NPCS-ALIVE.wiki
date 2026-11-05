@@ -36,7 +36,7 @@ An item exactly at the mean gets weight 1. An item twice the mean gets weight 0.
 
 ## Completion rewards
 
-Personal reputation = personalReward + floor(max(0, itemWeight − mean)).
+`Personal reputation = personalReward + floor(max(0, itemWeight − mean))`
 
 With the default base 5, an item five weight points above the mean gives 10 personal reputation. This is a reward for the delivery, not multiplied by item count. Faction reward is the configured flat amount.
 
