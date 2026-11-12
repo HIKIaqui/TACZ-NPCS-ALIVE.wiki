@@ -19,7 +19,7 @@
 | speed | 1 | Navigation multiplier; >0–4 |
 | socialRadius | 6 | Social vicinity; 0–24 |
 
-Rest is subordinate to urgent behavior. It does not make an NPC ignore combat. The separate offline `rest` action spends time-wallet credit to heal; its cost is not configured here.
+Rest is subordinate to urgent behavior. It does not make an NPC ignore combat. The separate offline `rest` action spends [time-wallet](https://github.com/HIKIaqui/TACZ-NPCS-ALIVE/wiki/Offline-Actions) credit to heal; its cost is not configured here.
 
 ## campfire: NPC capability
 
