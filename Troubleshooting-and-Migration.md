@@ -49,7 +49,7 @@ Inspect with commands first. Keep normal world backups when migrating an establi
 
 ## Limits to remember
 
-Cargo max is 36 ordinary slots. Follow distances and support duration are fixed code choices. Shotgun/native gun spread can still produce accidental hits after the pre-shot check. The full modpack and very large populations can have additional compatibility/performance effects; successful small server tests do not prove every combination.
+Cargo max is 36 ordinary slots. Follow distances and support duration are fixed code choices. Shotgun/native gun spread can still produce accidental hits after the pre-shot check. The full modpack i made this mod for and very large populations can have additional compatibility/performance effects; successful small server tests do not prove every combination.
 
 ---
 
