@@ -1,9 +1,5 @@
 # Getting started
 
-## Install the matching build
-
-Use Java 21 and Minecraft 1.21.1 NeoForge. The documentation baseline was built with NeoForge 21.1.262, TaCZ 1.1.8-hotfix-r7, Player Animator 2.0.1+1.21.1 and Aviel's Dialogue Mod (ADM) 0.8.5. These are the tested dependency versions, not a claim that every newer version is compatible.
-
 ## First custom NPC
 
 Merge this entry into `config/tacznpc_loadouts.json`:
