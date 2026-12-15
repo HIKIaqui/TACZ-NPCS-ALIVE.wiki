@@ -36,6 +36,27 @@ Require `restingRange ≤ calmRange ≤ alertRange`. Detection remains subject t
 
 Alert is separate from having a live target. An NPC can stay alert after its opponent disappears. Ordinary dialogue observes the combat/alert restrictions; a leader has special interaction rules for their own [companion](Companions).
 
+## combatAwareness
+
+Use `combatAwareness` globally or under `loadouts.<id>`. These are the main groups under that section.
+
+| Group | Default behavior |
+| --- | --- |
+| `vision` | New player and active follower targets must be within range and a 120° field of view, with clear line of sight. Set `players` or `followers` to change who uses that cone. `suspicionRadius` is 10 blocks around the incident. |
+| `search` | When the NPC reaches the last known position and starts a local search, the default search lasts 200 ticks and covers a 6-block radius. |
+| `allyAlert` | Reports about visually tracked targets carry a position. The delay defaults to 0.3 seconds per block. Reacquisition reports and transfer after a one-hit kill are enabled by default. The radius is set by `perception.allyAlertRadius`. |
+| `minorRetaliation` | A qualifying light hit can trigger a brief melee response. Up to 2.5 damage allows one swing, while hits above 2.5 and up to 5 allow two. The default limits are 100 ticks to locate the attacker and 100 ticks for the attempt. |
+
+`combatAiType` controls the reaction after contact and influences how the NPC investigates.
+
+| Value | Behavior |
+| --- | --- |
+| `seeker` | The default. Investigates the last known position and searches the area. |
+| `hesitant` | Backs away after losing visual contact. `retreatDistance` defaults to 10 blocks. |
+| `tactical_seeker` | Coordinates with nearby allies, assigns positions when possible and advances together. `tacticalMaxWaitTicks` defaults to 160 ticks. |
+
+See [faction exposure](Factions-and-Reputation#faction-exposure-and-witnesses) for the consequences of being identified.
+
 ## damageEscape
 
 | Key | Default | Meaning / bounds |

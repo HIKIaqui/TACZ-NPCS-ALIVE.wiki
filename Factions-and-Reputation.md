@@ -73,7 +73,15 @@ Stored scores support -1,000,000,000 to +1,000,000,000 per component, not merely
 
 These tier boundaries are fixed. Changing hostileAt/alliedAt changes behavioral gates, not the fixed greeting/price tier names.
 
-Player hits cause -5 personal reputation. A hit is tolerated if the **pre-hit effective reputation** is allied or higher; the next hit is checked against the new score. For example, 50 → 45 is tolerated, while the next hit starts from 45. Killing an NPC costs 5 reputation with its faction. These penalty amounts are currently fixed.
+Player hits cause −5 personal reputation. The NPC uses the **pre-hit effective reputation** when deciding whether to tolerate a hit. For example, the first hit at 50 starts from allied and leaves you at 45. A qualifying light hit can also trigger [brief retaliation](Behavior-and-Perception#combatawareness).
+
+## Faction exposure and witnesses
+
+When a player's kill of an NPC is witnessed, or the faction has already identified the player, the kill costs 5 faction reputation. An unseen kill can be counted later if that faction identifies the player during the retention window.
+
+The `exposure` section of `tacznpc_reputation.json` controls both windows. `durationTicks` and `unseenKillRetentionTicks` each default to 24000. With `resetOnSleep: true`, completing a night of sleep clears the current exposure and pending unseen kills.
+
+Development builds give [merchants](Merchants) their own configurable kill penalty.
 
 Use [reputation commands](Commands) for inspection and administration. Use [greetings](Greetings-and-Replies) and [prices](Trading-and-Currencies) to customize reactions.
 

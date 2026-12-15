@@ -1,15 +1,15 @@
-# TACZ NPCs Alive : Configuration Wiki
+# TACZ NPCs Alive Wiki
 
-Build NPC groups that have their own equipment, relationships, supplies and goals. This wiki explains the configuration used by the customized TACZ NPCs Alive build.
+Build NPC groups with their own equipment, relationships, supplies and goals. This wiki covers playing with the mod and configuring it.
 
-**Documentation baseline:** `2.2.1-hiki.c2me.1` (Minecraft 1.21.1). Older upstream releases may not support these settings. The latest cumulative patch includes all the systems described here; a historical release name does not identify a separate required mod.
+The published version covered here is [2.7.1 for NeoForge](https://github.com/HIKIaqui/TACZ-NPCS-ALIVE/releases/tag/ConfigAndOptimizationUpdate), using Minecraft 1.21.1 for the examples. Pages marked **Development build** cover later changes on `main`.
 
 ## Start here
 
-1. [Getting started](Getting-Started): installation, first NPC and first reload.
-2. [Configuration map](Configuration-Map): which file controls what.
-3. [Configuration recipes](Configuration-Recipes): small changes for common goals.
-4. [Commands](Commands): inspect what the server actually loaded.
+1. [Getting started](Getting-Started) covers installation, your first NPC and your first reload.
+2. [Configuration menu](Configuration-Menu) shows where to edit settings and restore defaults.
+3. [Configuration map](Configuration-Map) and [configuration recipes](Configuration-Recipes) cover JSON editing.
+4. [Commands](Commands) help you inspect what the server loaded.
 
 ## Choose a system
 
@@ -30,9 +30,14 @@ Build NPC groups that have their own equipment, relationships, supplies and goal
 | Give NPCs autonomous objectives and levels | [Quests](Quests) and [progression](Levels-and-Progression) |
 | Simulate activity away from players | [Offline actions](Offline-Actions), [biome loot](Biome-Loot), [travel](Travel) |
 | Recruit and command NPCs | [Companions](Companions) |
+| Assign and light a home | [Follower homes](Companions#follower-homes) |
 | Fix a rejected or ineffective setting | [Troubleshooting and migration](Troubleshooting-and-Migration) |
 
-The companion system is separate from autonomous quests. A player's supply request is also separate from the NPC's own exploration quest. Follow the links above instead of trying to configure all three in one file.
+## Development build
+
+- [Farming and scavenging](Farming-and-Scavenging) adds crop and supply orders to **Manage Home…**.
+- [Merchants](Merchants) covers merchant profiles, shop requirements, stock, sale XP and dialogue.
+- [Combat](Combat#dmr-in-development-builds) covers the DMR fix for newer TaCZ gunpacks.
 
 ---
 

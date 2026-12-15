@@ -38,15 +38,21 @@ This is not player immunity: hostile and player-origin damage are unchanged.
 
 Damage reduction remains enabled. To disable only mitigation, set damageReduction.enabled=false instead.
 
-## Undo the built-in minigun modifiers
+## Neutralize a global minigun override for one loadout
+
+If your global config already modifies the minigun's burst and shot interval, set both percentages to 100 for the loadout that should use the base values. For all loadouts to use the base values, remove the global entry and any equivalent loadout overrides.
 
 ```json
 {
-    "combat": {
-        "weaponModifiers": {
-            "tacz:minigun": {
-                "burstShotsPercent":100,
-                "shotIntervalTicksPercent":100 
+    "loadouts": {
+        "guard": {
+            "combat": {
+                "weaponModifiers": {
+                    "tacz:minigun": {
+                        "burstShotsPercent": 100,
+                        "shotIntervalTicksPercent": 100
+                    }
+                }
             }
         }
     }

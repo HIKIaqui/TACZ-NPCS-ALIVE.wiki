@@ -1,7 +1,8 @@
 ## Start here
 
-- [TACZ NPCs Alive : Configuration Wiki](Home)
+- [TACZ NPCs Alive Wiki](Home)
 - [Getting started](Getting-Started)
+- [Configuration menu](Configuration-Menu)
 - [Configuration map and inheritance](Configuration-Map)
 - [Configuration recipes](Configuration-Recipes)
 
@@ -12,7 +13,7 @@
 - [Resting, campfires and social space](Campfires-and-Resting)
 - [Combat: reaction, accuracy and firing patterns](Combat)
 - [Administrator commands](Commands)
-- [Recruitment and companion orders](Companions)
+- [Companions and follower homes](Companions)
 - [Dialogue profiles and selection rules](Dialogues)
 - [Factions, relations and player reputation](Factions-and-Reputation)
 - [Friendly-fire prevention and damage protection](Friendly-Fire)
@@ -28,3 +29,8 @@
 - [Experimental offline travel](Travel)
 - [Troubleshooting and migration](Troubleshooting-and-Migration)
 - [Weapon-specific percentage modifiers](Weapon-Modifiers)
+
+## Development build
+
+- [Farming and scavenging](Farming-and-Scavenging)
+- [Merchants](Merchants)

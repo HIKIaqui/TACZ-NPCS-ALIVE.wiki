@@ -15,7 +15,7 @@
 }
 ```
 
-These two minigun modifiers are already built in, including for older files without this map. Unspecified other guns use 100% in every field.
+This example adds custom modifiers for `tacz:minigun`. The built-in map in 2.7.1 is empty, and a missing modifier uses 100%. Existing config files keep their explicit GunId entries.
 
 Use a **TaCZ GunId**, not the generic item ID. A minigun and M249 can both use `tacz:modern_kinetic_gun` as their item while requiring different firing behavior.
 
@@ -52,7 +52,9 @@ A loadout replaces only the percentages it supplies; it does not multiply the gl
 }
 ```
 
-The guard gets x7 burst count and inherits the minigun's 25% extra interval. Set those two fields explicitly to 100 to neutralize the built-in minigun behavior. An empty map/object inherits; it does not remove built-ins.
+With both examples applied, the guard gets x7 burst count and inherits the global 25% shot interval. Set a field to 100 to neutralize an inherited percentage for that loadout. Remove the global GunId entry to clear its global modifiers.
+
+To add or remove a GunId from the main menu, see [Configuration menu](Configuration-Menu#edit-modifiers-for-a-specific-weapon).
 
 GunId keys must be valid lowercase namespaced resource IDs (at most 256 characters). At most 1024 modifier entries may be supplied in one map. A syntactically valid ID still needs a matching installed gun to have any effect.
 

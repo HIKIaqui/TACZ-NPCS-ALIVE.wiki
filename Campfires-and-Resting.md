@@ -11,8 +11,8 @@
 | searchRadius | 24 | POI search radius; 1–64 |
 | searchIntervalTicks | 100 | Search cadence; 20–72000 |
 | chance | 0.5 | Attempt probability; 0–1 |
-| minDurationTicks | 200 | Minimum resting duration; at least 1 |
-| maxDurationTicks | 600 | Maximum duration; ≥ minimum, ≤72000 |
+| minDurationTicks | 600 | Minimum resting duration; at least 1 |
+| maxDurationTicks | 1200 | Maximum duration; ≥ minimum, ≤72000 |
 | minCooldownTicks | 600 | Minimum cooldown; at least 20 |
 | maxCooldownTicks | 1800 | Maximum cooldown; ≥ minimum, ≤72000 |
 | travelTimeoutTicks | 200 | Time allowed to reach the rest location; 20–72000 |
@@ -20,6 +20,15 @@
 | socialRadius | 6 | Social vicinity; 0–24 |
 
 Rest is subordinate to urgent behavior. It does not make an NPC ignore combat. The separate offline `rest` action spends [time-wallet](https://github.com/HIKIaqui/TACZ-NPCS-ALIVE/wiki/Offline-Actions) credit to heal; its cost is not configured here.
+
+### Eating, reloading and social behavior
+
+During active rest, NPCs can reload an incomplete magazine and eat food from their cargo. Food heals based on its nutrition. Eating plays sounds and shows item particles. NPCs can talk to nearby allies with sounds and occasional particles. They lower their weapons during rest once any reload is done, and sit by lit campfires when idle.
+
+| Group | Settings and defaults |
+| --- | --- |
+| `rest.maintenance` | `checkIntervalTicks: 100`, `reloadWeapons: true`, `eatFood: true`, `eatAtFullHealthChance: 0.02`, `nutritionHealingMultiplier: 1` |
+| `rest.conversation` | `enabled: true`, `minIntervalTicks: 50`, `maxIntervalTicks: 120`, `particleChance: 0.2` |
 
 ## campfire: NPC capability
 

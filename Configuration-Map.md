@@ -1,6 +1,6 @@
 # Configuration map and inheritance
 
-All paths below are relative to the active server's `config/`.
+All paths below are relative to the active server's `config/`. The [configuration menu](Configuration-Menu) edits supported settings in the local instance.
 
 | File or directory | Controls | Override shape |
 | --- | --- | --- |
@@ -10,6 +10,7 @@ All paths below are relative to the active server's `config/`.
 | tacznpc_behavior.json | Rest, perception, escape, campfires, combat, gun modifiers, friendly fire | Global sections → loadouts.ID.section; campfires is global only |
 | tacznpc_inventory.json | Cargo, interests, sharing, shop policy and currencies | defaults → loadouts.ID; commerce is global |
 | tacznpc_reputation.json | Hostile/allied thresholds and initial faction scores | Global; factionDefaults by faction ID |
+| tacznpc_follower_homes.json | Minimum and maximum clear floor area for assigning a home | Global only |
 | tacznpc_requests.json | Supply request eligibility and rewards | defaults → loadouts.ID |
 | tacznpc_dialogue.json | Conversation limits and profile selection | Ordered rules |
 | tacznpc_dialogues/*.json | Authored conversation graphs | Profiles selected by rules |
@@ -20,6 +21,9 @@ All paths below are relative to the active server's `config/`.
 | tacznpc_offline_actions.json | Time wallet, action costs and selection weights | offlineActions → loadouts.ID.offlineActions |
 | tacznpc_loot/*.json | Offline loot pools selected by biome | Exact biome file replaces default.json |
 | tacznpc_travel.json | Experimental offline relocation | Global only |
+| tacznpc_travel_biomes.json | Horizontal travel distances for biome objectives | Defaults, biome IDs and biome tags |
+
+Development builds also use [`tacznpc_merchants.json`](Merchants), whose root keys are merchant profile IDs referenced by a loadout's `merchantProfile`.
 
 ## One ID connects several files
 
@@ -41,7 +45,7 @@ Use `/tacznpcs_reload`. Each subsystem has its own result; this command is not o
 
 Templates/factions/structures are parsed together. Offline actions and biome loot are loaded together. Dialogue profiles, replies, greetings and request settings are installed together. A failed subsystem reload retains its previous snapshot; other subsystems may still reload successfully. Read the log.
 
-Missing new fields usually inherit current built-ins, so an older file can gain new defaults without being rewritten. This includes minigun modifiers and friendly-fire protection. Some obsolete schemas are explicitly rejected; see [migration](Troubleshooting-and-Migration).
+Missing new fields usually inherit current built-ins, so an older file can gain new defaults without being rewritten. The current built-in gun-specific modifier map is empty. Older files retain any explicit entries they already contain. See [migration](Troubleshooting-and-Migration) for obsolete schemas.
 
 Files under `tacznpc_examples/biome-loot-v0.2/` are references, not active configuration. Runtime-generated ADM conversation/shop definitions are implementation data; edit this mod's inputs rather than generated offers.
 

@@ -27,7 +27,7 @@ Defensive and close are defaults. The visible toggle offers the alternative to t
 
 ## Defensive support
 
-The NPC may attack a specific non-allied entity that damaged its leader in the last 1200 ticks. It also helps against a living entity first damaged by the leader, including projectiles, **only if it has no current target at that hit**. An already-busy follower retains its target and does not queue the second victim.
+The NPC may attack a non-allied mob that is already targeting the follower or its leader, even before the first hit. It may also attack a non-allied entity that damaged its leader in the last 1200 ticks. If the leader hits a living entity, including with a projectile, a follower with no current target can assist. An already-busy follower retains its target.
 
 Outgoing support checks loaded followers within 64 blocks of the leader, with sight and current detection range to the victim. Conversation and priority catch-up block support. Support memories expire after 1200 ticks and are runtime-only; attack/distance preferences persist in the NPC's saved data.
 
@@ -38,6 +38,16 @@ Give Equipment prefers a nonempty offhand, falling back to the main hand only wh
 The leader can interact with an alerted/fighting follower. Conversation clears and holds combat, and is not ended by the ordinary timeout/alert gate. A real hit to the follower closes it immediately. Distance, sight, death and logout restrictions still apply. Shift bypasses the integration's normal interaction.
 
 Catch-up outranks chasing/shooting while emergency escape and floating retain priority. Waiting does not make the NPC invulnerable or disable all combat.
+
+## Follower homes
+
+1. Bring a recruited follower inside a sheltered room and choose **Orders. → Set home here.** The room needs solid flooring, a roof and mostly closed walls. The scan starts at the follower's feet and counts connected, clear floor blocks on the same level, with at least two blocks of headroom. A clear 5×5 interior is enough for the default minimum.
+2. Choose **Return home.** to send the follower there. **Follow me.** resumes following.
+3. Open **Manage Home… → Light the house.** to let the follower place torches on dark floor tiles while at home. Leave ordinary torches in an accessible chest near the room. For an admin test, you can also add torches to its cargo with [`/tacznpcs_inventory give`](Commands). Use **Stop lighting the house.** to pause the job, or **Set a new home here.** to assign a different room.
+
+`config/tacznpc_follower_homes.json` controls the floor area. Defaults are `minimumFloorBlocks: 25` and `maximumFloorBlocks: 512`. The minimum must be positive and no greater than the maximum. The maximum must be a power of two.
+
+Development builds add [farming and scavenging](Farming-and-Scavenging) to **Manage Home…**.
 
 ## Configuration limits
 

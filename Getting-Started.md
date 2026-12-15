@@ -1,5 +1,11 @@
 # Getting started
 
+## Install and configure
+
+Install the [TACZ NPCs Alive release](https://github.com/HIKIaqui/TACZ-NPCS-ALIVE/releases/tag/ConfigAndOptimizationUpdate) with NeoForge for your Minecraft version. The examples below use Minecraft 1.21.1 and Java 21. The 2.7.1 build requires TaCZ 1.2.0 or newer and ADM 0.8.5. Use matching builds on the client and dedicated server.
+
+From the main menu, open **Mods**, select **TacZ: NPCs**, then click **Config** to edit the local instance. See [Configuration menu](Configuration-Menu) for scopes, tooltips and reset. Dedicated servers use their own `config/` directory. See the [configuration map](Configuration-Map) for loadouts and other JSON files.
+
 ## First custom NPC
 
 Merge this entry into `config/tacznpc_loadouts.json`:

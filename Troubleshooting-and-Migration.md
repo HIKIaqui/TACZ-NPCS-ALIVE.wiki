@@ -19,8 +19,11 @@ Reload groups are independent. A rejected file retains its group's old snapshot,
 | Cannot recruit | Effective reputation must meet alliedAt; verify personal plus faction score and existing ownership. |
 | Cannot talk after a fight | Ordinary NPCs can remain alert. The owner interaction exception applies only to their own follower. |
 | Follower stands still | Waiting mode, leader offline/dead/other dimension, unloaded chunks, conversation, or a blocked navigation path. No recovery teleport exists. |
+| Follower refuses a home | Stand the follower under a roof with mostly closed walls and check the connected clear floor area. See [follower homes](Companions#follower-homes). |
+| Config screen asks you to leave the world | Open it through **Mods → Config** from the Minecraft main menu. See [configuration menu](Configuration-Menu). |
 | Wrong equipment is offered | A nonempty offhand takes precedence. Empty it to use the main hand. |
 | NPC holds fire | An ally can block the shot corridor; inspect shotCheck before increasing burst size. |
+| NPC firing crashes with `Unexpected value: dmr` | Use a build with the [DMR compatibility fix](Combat#dmr-in-development-builds). |
 | Friendly-fire damage still high | Confirm source is this mod's NPC, rules enabled, ally/group recognition and shooter loadout. Player shots are unchanged. |
 | Shop empty | Cargo rather than equipment; priced interest; not protected/currency; canTrade; reputation; representable positive price. |
 | Equivalent coins refused | Payment is the exact displayed item combination, not an automatic currency exchange. |

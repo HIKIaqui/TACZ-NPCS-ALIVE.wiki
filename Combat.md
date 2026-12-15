@@ -80,6 +80,12 @@ A common firing field supplied at the loadout level replaces the inherited value
 
 TaCZ still controls ammunition, reload, bolting, spin-up and native cooldown. Reducing extra AI delay cannot promise a fire rate above those limits. First-shot reaction is not reset merely by interrupting a movement goal.
 
+## DMR in development builds
+
+Use a build that includes the [DMR compatibility fix](https://github.com/HIKIaqui/TACZ-NPCS-ALIVE/commit/3d7c6f1d29034f211e69d64b8ed04727840f9f32) if a newer TaCZ gunpack reports `Unexpected value: dmr` when an NPC fires. This fix landed after the 2.7.1 release tag.
+
+The fixed build accepts `combat.weapons.dmr` and defaults to a 2–4 tick extra shot interval, 1–2 shots per burst and an 18–36 tick burst pause. You can override those ranges globally or per loadout like any other weapon category.
+
 ---
 
 [Home](Home) · [Configuration map](Configuration-Map) · [Troubleshooting](Troubleshooting-and-Migration)
