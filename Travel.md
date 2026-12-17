@@ -12,7 +12,7 @@
 | sitesPerRecord | 8 | 1–64; destination samples |
 | arrivalCooldownTicks | 1200 | 20–1728000 |
 
-An eligible NPC with an active quest can leave outside player observation. Its complete serialized state is stored in the world's travel ledger; it does not remain as an invisible ticking entity.
+An eligible NPC with an active quest can leave outside player observation. In 2.8.0, autonomous NPCs with a settlement assignment are also excluded from this travel system, alongside followers and merchants. Its complete serialized state is stored in the world's travel ledger; it does not remain as an invisible ticking entity.
 
 ## Distances for biome objectives
 

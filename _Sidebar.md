@@ -34,3 +34,6 @@
 
 - [Farming and scavenging](Farming-and-Scavenging)
 - [Merchants](Merchants)
+- [Settlements and autonomous housing](Settlements)
+- [Creating settlement structures](Creating-Settlement-Structures)
+- [Village outbuildings (additional patch)](Village-Outbuildings)

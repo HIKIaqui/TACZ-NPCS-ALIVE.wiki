@@ -55,6 +55,10 @@ Recruitment uses alliedAt. Friendly-fire safety is configurable in behavior. The
 
 Bound companions pause autonomous quest progression, offline action execution and offline travel; saved progress is retained. They use ordinary navigation, with no recovery teleport, forced chunks or automatic dimension following.
 
+## Autonomous housing and sleep (2.8.0)
+
+The [settlement construction system](Settlements) belongs to autonomous NPCs, rather than to a follower managing the player-assigned home. Followers staying at their assigned home can sleep in an available reachable bed at night; this does not make the follower begin founding or upgrading independent settlements.
+
 ---
 
 [Home](Home) · [Configuration map](Configuration-Map) · [Troubleshooting](Troubleshooting-and-Migration)

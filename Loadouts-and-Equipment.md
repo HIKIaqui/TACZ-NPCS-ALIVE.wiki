@@ -49,6 +49,10 @@ Use `/summon tacznpcs:npc ~ ~ ~ {template:"guard"}` to test. NPC entity type is 
 
 See [relations](Factions-and-Reputation), [spawn rules](Spawning-and-Structures) and [starting levels](Levels-and-Progression).
 
+## Autonomous builders (2.8.0)
+
+The generated loadout file includes `builder` in faction `villagers`. The two built-in shelter profiles select these IDs. There is no special builder boolean: profile `factions` and `loadouts` determine who can found compatible structures or initiate their upgrades. Other autonomous NPCs of the same faction can apply for beds and help with a shared housing project. See [settlements](Settlements) for a mergeable builder loadout and [structure profiles](Creating-Settlement-Structures#profile-reference) for the filters.
+
 ---
 
 [Home](Home) · [Configuration map](Configuration-Map) · [Troubleshooting](Troubleshooting-and-Migration)

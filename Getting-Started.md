@@ -45,6 +45,10 @@ The AK-47 GunId must exist in the installed gunpack. The summon command is an ad
 - Give the NPC cargo with [inventory commands](Commands) to test its shop.
 - Set faction reputation to 50 to test recruitment; the standard initial reputation is 0.
 
+## Test autonomous construction (2.8.0 development build)
+
+Use the built-in builder loadout and a clear area with nearby wood to test [autonomous settlements](Settlements). Use [creating settlement structures](Creating-Settlement-Structures) to export and register custom vanilla NBT templates, define materials and create upgrade stages. These features require the newer 2.8.0 build, not the published 2.7.1 release linked above.
+
 ## Editing rules
 
 Use JSON with double quotes, no comments and no trailing commas. IDs and field names are case-sensitive. Use fully qualified registry IDs such as `minecraft:bread`.

@@ -28,6 +28,10 @@ The follower harvests ripe wheat, beetroot, carrots and potatoes. It **replants 
 
 This order runs independently of the [autonomous quest travel](Travel) toggle.
 
+## Village production (additional 2.8.0 patch)
+
+The [village outbuilding system](Village-Outbuildings) is a separate feature for autonomous settlements. Its farms and orchards generate configurable daily batches into shared warehouse chests without player farming orders. The follower farming/chest rules above do not set village output or storage.
+
 ---
 
 [Home](Home) · [Companions](Companions) · [Biome loot](Biome-Loot)

@@ -34,6 +34,20 @@ Reload groups are independent. A rejected file retains its group's old snapshot,
 | NPC has no new gear after reload | Existing equipment persists; identity reload does not reroll it. |
 | Military starts at level 2 | Built-in floor for the exact military loadout ID; set minSpawnLevel=0 to remove it. |
 
+## Autonomous construction (2.8.0)
+
+| Symptom | Check |
+| --- | --- |
+| Builder never starts work | Compatible loadout/faction profile, peaceful autonomous NPC, mobGriefing, valid loaded plot and supplies. An older loadout file may need the builder entry merged in. |
+| House complete but not upgraded | The house needs a full resident list and waiting applicants, plus a compatible configured upgrade. Run /tacznpcs_settlements; inspect its blocker or supply/navigation issues. |
+| Upgrade blocked by terrain | Clear the indicated obstruction or prepare a dry, solid annex. Only shallow earthwork is automatic. |
+| Fixed NBT but still get `must keep the previous beds in place` | Compare relative bed-head positions, then /reload, wait for completion, then /tacznpcs_reload. Check for a generated template masking your datapack. |
+| Changed template but old project remains | Layouts already recorded by the settlement are saved snapshots. Test on a fresh settlement; do not delete world data to force it. |
+| Unknown setting minResidents or dailyProduction | These fields require the [additional village patch](Village-Outbuildings), not just base 2.8.0. |
+| Village production not appearing | On the additional patch: check admitted residents, completed farm/warehouse, day change, loaded valid chests and pending deliveries. |
+
+See [creating settlement structures](Creating-Settlement-Structures#common-errors) for template validation and file paths.
+
 ## Removed or misleading old configuration
 
 - Replace aligned/opposed with faction plus numeric relations. The old arrays are rejected.

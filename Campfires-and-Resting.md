@@ -69,6 +69,10 @@ During active rest, NPCs can reload an incomplete magazine and eat food from the
 
 The example disables timed extinction globally and prevents the guard from creating campfires. It still permits lighting existing ones. Disabling construction does not disable the other offline actions.
 
+## Sleeping in 2.8.0
+
+At night, peaceful NPCs may sleep in a settlement bed, an unoccupied bed at their assigned follower home (while staying there), or a merchant shop bed (when not escorting). The bed must be loaded, usable and reachable. Daytime or urgent behavior wakes them. See [settlements](Settlements#sleeping) for housing allocation. This is independent of the active-rest POI settings above.
+
 ---
 
 [Home](Home) · [Configuration map](Configuration-Map) · [Troubleshooting](Troubleshooting-and-Migration)

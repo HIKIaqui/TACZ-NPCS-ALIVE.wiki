@@ -1,5 +1,7 @@
 # Spawning and structure replacement
 
+For NPCs building their own structures in 2.8.0, use [settlement templates and profiles](Creating-Settlement-Structures) instead. The world-generation file on this page only configures mob replacement.
+
 **File:** `tacznpc_structures.json`. Root keys are structure registry IDs; each contains an array of replacement rules.
 
 ```json

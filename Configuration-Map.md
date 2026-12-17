@@ -22,8 +22,11 @@ All paths below are relative to the active server's `config/`. The [configuratio
 | tacznpc_loot/*.json | Offline loot pools selected by biome | Exact biome file replaces default.json |
 | tacznpc_travel.json | Experimental offline relocation | Global only |
 | tacznpc_travel_biomes.json | Horizontal travel distances for biome objectives | Defaults, biome IDs and biome tags |
+| [NpcSchematicsConfig/*.json](Creating-Settlement-Structures) (2.8.0) | Autonomous housing profiles, template IDs, material costs and upgrade links | One profile per file; faction and loadout filters |
 
 Development builds also use [`tacznpc_merchants.json`](Merchants), whose root keys are merchant profile IDs referenced by a loadout's `merchantProfile`.
+
+The actual construction layout is a vanilla NBT resource in a datapack, not a JSON in this directory. The [additional village patch](Village-Outbuildings) adds support-building types, resident thresholds and daily item production to these profiles.
 
 ## One ID connects several files
 
@@ -44,6 +47,8 @@ Development builds also use [`tacznpc_merchants.json`](Merchants), whose root ke
 Use `/tacznpcs_reload`. Each subsystem has its own result; this command is not one transaction across every file.
 
 Templates/factions/structures are parsed together. Offline actions and biome loot are loaded together. Dialogue profiles, replies, greetings and request settings are installed together. A failed subsystem reload retains its previous snapshot; other subsystems may still reload successfully. Read the log.
+
+Settlement profiles are installed together. A rejected profile retains the previous set. For changed NBT files, run `/reload` first, wait for it to complete, then `/tacznpcs_reload`. Saved construction plans and bed assignments are world state.
 
 Missing new fields usually inherit current built-ins, so an older file can gain new defaults without being rewritten. The current built-in gun-specific modifier map is empty. Older files retain any explicit entries they already contain. See [migration](Troubleshooting-and-Migration) for obsolete schemas.
 

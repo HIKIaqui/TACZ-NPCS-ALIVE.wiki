@@ -2,7 +2,7 @@
 
 Build NPC groups with their own equipment, relationships, supplies and goals. This wiki covers playing with the mod and configuring it.
 
-The published version covered here is [2.7.1 for NeoForge](https://github.com/HIKIaqui/TACZ-NPCS-ALIVE/releases/tag/ConfigAndOptimizationUpdate), using Minecraft 1.21.1 for the examples. Pages marked **Development build** cover later changes on `main`.
+The published version covered here is [2.7.1 for NeoForge](https://github.com/HIKIaqui/TACZ-NPCS-ALIVE/releases/tag/ConfigAndOptimizationUpdate), using Minecraft 1.21.1 for the examples. Pages marked **Development build** cover later changes on `main`, including autonomous housing in [2.8.0](https://github.com/HIKIaqui/TACZ-NPCS-ALIVE/commit/deb1797bba9908fdade1abb042ab989eb2536f88). Separately marked follow-up patches are not assumed to be part of main.
 
 ## Start here
 
@@ -38,6 +38,9 @@ The published version covered here is [2.7.1 for NeoForge](https://github.com/HI
 - [Farming and scavenging](Farming-and-Scavenging) adds crop and supply orders to **Manage Home…**.
 - [Merchants](Merchants) covers merchant profiles, shop requirements, stock, sale XP and dialogue.
 - [Combat](Combat#dmr-in-development-builds) covers the DMR fix for newer TaCZ gunpacks.
+- [Settlements](Settlements) covers autonomous building, shared housing, upgrades and sleep in 2.8.0.
+- [Creating settlement structures](Creating-Settlement-Structures) explains vanilla NBT templates, datapacks, profile filters and material costs.
+- [Village outbuildings](Village-Outbuildings) covers the additional village patch with shared storage and production.
 
 ---
 

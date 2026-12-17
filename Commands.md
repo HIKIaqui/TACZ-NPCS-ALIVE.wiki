@@ -91,6 +91,14 @@ Add grants 1–1000000 points to **all existing NPCs**, including unloaded ones 
 
 Recall requests a safe return; it is not immediate teleportation to the administrator. The origin must become loaded, safe and outside observation.
 
+## Settlements (2.8.0)
+
+```mcfunction
+/tacznpcs_settlements
+```
+
+Lists up to 12 recorded shelters closest to the command source in the current dimension. Reports profile ID, origin, resident slots, waiting applicants and work/upgrade status. In the [additional village patch](Village-Outbuildings), the output is grouped by village and includes support buildings and pending production deliveries. This is a read-only diagnostic, not a command to force construction or reset housing. See [settlement testing](Settlements#inspecting-progress-and-testing-supplies).
+
 ---
 
 [Home](Home) · [Configuration map](Configuration-Map) · [Troubleshooting](Troubleshooting-and-Migration)
