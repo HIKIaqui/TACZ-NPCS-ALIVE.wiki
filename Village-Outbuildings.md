@@ -1,9 +1,5 @@
 # Villages, shared storage and production
 
-**Additional village patch for 2.8.0 (not in main at deb1797).** This page describes the follow-up village patch supplied for local testing. Apply it to the base version before using the fields on this page. The [base settlements guide](Settlements) and [structure creation guide](Creating-Settlement-Structures) cover the housing features already on main.
-
-The patch groups nearby same-faction houses into one village. Residents share a storage room, a tree farm and a crop farm. They can help build the same projects, draw construction supplies from shared storage and deposit unused building materials.
-
 ## Village territory
 
 - Houses in the same dimension and faction join a nearby village within 40 blocks of the first house's origin. A village has a separate capacity and waiting queue for each house, but one shared building of each support type.
